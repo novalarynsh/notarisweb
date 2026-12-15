@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sopiah Notaris &amp; PPAT | Layanan Akta Otentik &amp; Legalitas Modern</title>
+  <meta name="description" content="Kantor Notaris & Pejabat Pembuat Akta Tanah (PPAT) Pratama Wijaya, S.H., M.Kn. Layanan akta otentik, pendirian PT, AJB, balik nama sertifikat, dan portal pelacakan berkas digital." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- INDIKATOR PROGRES SCROLL -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- MINIMALIST MODERN NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 3v18"></path>
+            <path d="M5 7h14"></path>
+            <path d="M5 7l-3 6h6l-3-6z"></path>
+            <path d="M19 7l-3 6h6l-3-6z"></path>
+          </svg>
+        </div>
+        <span class="brand-name">Sopiah<span>Notaris</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#timeline">Alur Cepat</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#eksplorasi">Dokumen</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline-dark btn-sm" id="navAuthBtn">Login Portal</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CENTERED HERO SECTION (MATCHING design1.webp) -->
+  <section class="hero" id="beranda">
+    <div class="container hero-wrapper">
+
+      <!-- FLOATING WIDGETS LEFT & RIGHT -->
+      <div class="hero-floats-container">
+        <!-- Floating Left: Spline Growth Chart Card -->
+        <div class="hero-float hero-float-left" data-parallax="0.03">
+          <svg class="hand-arrow" width="38" height="34" viewBox="0 0 45 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M38 6 C22 4, 12 14, 10 30"></path>
+            <path d="M5 24 L10 31 L16 25"></path>
+          </svg>
+          <div class="float-title">Akta Terbit Bulanan</div>
+          <svg width="155" height="54" viewBox="0 0 155 54" fill="none">
+            <path d="M4 40 C20 22, 32 22, 46 36 C60 50, 72 14, 88 28 C104 42, 118 8, 134 22 C142 30, 148 16, 152 10"
+                  stroke="#1152f2" stroke-width="2.4" stroke-linecap="round" fill="none" class="chart-line-path" />
+          </svg>
+          <div class="float-meta">
+            <span class="dot-indicator"><i class="dot-red"></i> 4.820 Akta</span>
+            <span class="dot-indicator"><i class="dot-blue"></i> 99.4% Tepat</span>
+          </div>
+        </div>
+
+        <!-- Floating Right: Client Trusted Card -->
+        <div class="hero-float hero-float-right" data-parallax="-0.03">
+          <svg class="hand-arrow" width="38" height="34" viewBox="0 0 45 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M7 6 C23 4, 33 14, 35 30"></path>
+            <path d="M29 25 L35 31 L40 24"></path>
+          </svg>
+          <div class="float-title">Klien Mempercayai</div>
+          <div style="display:flex;align-items:center;margin-top:0.35rem;">
+            <div class="avatar-stack">
+              <span class="avatar-chip" style="background:#1152f2;">BS</span>
+              <span class="avatar-chip" style="background:#0f172a;">SR</span>
+              <span class="avatar-chip" style="background:#2563eb;">AP</span>
+              <span class="avatar-chip" style="background:#475569;">DK</span>
+              <span class="avatar-chip" style="background:#1d4ed8;">RN</span>
+            </div>
+            <span class="trust-rating">★ 1.230+</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HERO MAIN COPY -->
+      <div data-reveal>
+        <div class="hero-eyebrow">
+          <span class="live-pulse"></span>
+          Kantor Notaris &amp; PPAT Pratama Wijaya, S.H., M.Kn.
+        </div>
+
+        <h1 class="hero-title">
+          Kantor Notaris &amp; PPAT Terpercaya bagi Bisnis Anda
+        </h1>
+
+        <p class="hero-subtitle">
+          Bersama kami wujudkan perlindungan hukum aset, properti, dan perusahaan Anda — katakan <u>"Aman"</u> pada setiap akta otentik.
+        </p>
+
+        <div class="hero-tags">
+          <span>Pendirian PT &amp; CV</span>
+          <span>Akta Jual Beli (AJB)</span>
+          <span>Balik Nama Sertifikat</span>
+          <span>Kontrak Bisnis</span>
+          <span>Waris &amp; Hibah</span>
+          <span>Legalisasi Resmi</span>
+        </div>
+
+        <div class="hero-cta-wrap">
+          <a href="#kontak" class="btn btn-primary">Mulai Konsultasi</a>
+        </div>
+
+        <!-- 4 Circular Quick Icon Badges -->
+        <div class="hero-quick-icons">
+          <a href="#layanan" class="quick-circle" title="Layanan AHU Korporasi">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+          </a>
+          <a href="#eksplorasi" class="quick-circle" title="Arsip & Format Akta">AK</a>
+          <a href="#timeline" class="quick-circle" title="Estimasi Waktu Proses">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </a>
+          <a href="login.html" class="quick-circle" title="Portal Pelacakan Klien">in</a>
+        </div>
+      </div>
+
+      <!-- GIANT DOME ARCH + INTEGRATED OFFICIAL SYSTEMS + BENTO PARTNER SPLIT -->
+      <div class="hero-dome-wrap" id="tentang">
+        <div class="hero-dome" aria-hidden="true"></div>
+
+        <!-- Trusted Partner / Official Legal Portals -->
+        <div class="partner-strip" data-reveal>
+          <div class="partner-label">Terintegrasi &amp; Terdaftar Resmi Pada</div>
+          <div class="partner-logos">
+            <div class="partner-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="9" height="9" rx="2" fill="#f43f5e"/>
+                <rect x="13" y="2" width="9" height="9" rx="2" fill="#10b981"/>
+                <rect x="2" y="13" width="9" height="9" rx="2" fill="#3b82f6"/>
+                <rect x="13" y="13" width="9" height="9" rx="2" fill="#f59e0b"/>
+              </svg>
+              AHU Kemenkumham
+            </div>
+            <div class="partner-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="4" width="20" height="16" rx="4" fill="#10b981"/>
+                <path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              ATR / BPN Elektronik
+            </div>
+            <div class="partner-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1152f2"/>
+                <path d="M8 10h5v4H8zM13 11l3-2v6l-3-2" fill="#fff"/>
+              </svg>
+              OSS RBA Indonesia
+            </div>
+            <div class="partner-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#1e293b"/>
+                <path d="M12 6v12M8 9h8" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              INI &amp; IPPAT Resmi
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento Split Row ("Work With Us" Blue Card + "Trusted Partner" Counter Card) -->
+        <div class="bento-partner-grid">
+          <div class="work-blue-card tilt-card" data-reveal="left">
+            <div class="work-blue-text">
+              <div class="work-blue-eyebrow">Pendampingan Resmi</div>
+              <h3>Konsultasi Bersama Kami</h3>
+              <p>SK Kemenkumham AHU-0148 &amp; SK PPAT BPN RI 218/KEP.</p>
+            </div>
+            <div class="notary-portrait-badge">
+              <div class="portrait-circle">PW</div>
+              <strong>Pratama Wijaya</strong>
+              <span>S.H., M.Kn.</span>
+            </div>
+          </div>
+
+          <div class="trusted-stats-card tilt-card" data-reveal="right">
+            <div class="trusted-stats-intro">
+              <h3>Mitra Legal Terpercaya</h3>
+              <p>Melayani perorangan, UMKM, hingga korporasi dengan sistem pelacakan berkas digital.</p>
+            </div>
+
+            <div class="counter-item">
+              <div class="counter-value">
+                <span class="js-counter" data-target="4800">0</span>+
+              </div>
+              <div class="counter-label">Akta Selesai</div>
+            </div>
+
+            <div class="counter-item">
+              <div class="counter-value">
+                <span class="js-counter" data-target="1230">0</span>
+              </div>
+              <div class="counter-label">Klien Terdaftar</div>
+            </div>
+
+            <div>
+              <a href="login.html" class="btn btn-primary btn-sm">Cek Berkas</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US + INTERACTIVE LIVE TIMELINE WIDGET -->
+  <section class="section" id="timeline">
+    <div class="container focus-grid">
+      <div data-reveal="left">
+        <span class="eyebrow">Mengapa Memilih Kami</span>
+        <h2 class="section-title">Kerja Cepat &amp; Presisi Hukum adalah Fokus Kami</h2>
+        <p class="section-desc">
+          Setiap dokumen diperiksa berlapis agar bebas sengketa dan selesai tepat waktu. Klik jenis layanan di bawah untuk melihat simulasi progres tahapan pengerjaan secara interaktif:
+        </p>
+
+        <!-- Interactive Timeline Switcher Buttons -->
+        <div class="focus-switcher">
+          <button type="button" class="timeline-mode-btn active" data-mode="pt">Pendirian PT &amp; AHU</button>
+          <button type="button" class="timeline-mode-btn" data-mode="ajb">AJB &amp; Balik Nama BPN</button>
+          <button type="button" class="timeline-mode-btn" data-mode="kontrak">Kontrak &amp; Waris</button>
+        </div>
+
+        <div class="focus-points">
+          <div class="focus-point">
+            <div class="focus-point-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Kerahasiaan Penuh</strong>
+              <span>Sesuai sumpah jabatan UUJN</span>
+            </div>
+          </div>
+          <div class="focus-point">
+            <div class="focus-point-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div>
+              <strong>Portal Real-Time</strong>
+              <span>Pantau status akta via Login</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Gantt Timeline Card (matching design1.webp) -->
+      <div class="timeline-widget tilt-card" data-reveal="right">
+        <div class="timeline-top">
+          <h3 id="timelineTitle">Timeline — Pendirian PT</h3>
+          <div class="timeline-legend">
+            <span class="legend-done">Selesai Proses</span>
+            <span class="legend-prog">Sedang Berjalan</span>
+          </div>
+        </div>
+
+        <div class="timeline-days">
+          <span>H-1</span>
+          <span>H-2</span>
+          <span>H-3</span>
+          <span>H-4</span>
+          <span>H-5</span>
+          <span>H-6</span>
+          <span>H-7</span>
+        </div>
+
+        <div class="timeline-grid-area">
+          <div class="timeline-marker-line" id="timelineMarker"></div>
+
+          <!-- Row 1 -->
+          <div class="timeline-row" id="tlRow1" style="padding-left:2%;">
+            <div class="timeline-pill done" id="tlPill1" style="width:62%;">
+              <span class="pill-pct" id="tlPct1">100%</span>
+              <span id="tlLabel1">Pesan Nama &amp; Verifikasi KTP</span>
+              <div class="mini-avatars">
+                <span style="background:#0f172a;">PW</span>
+                <span style="background:#38bdf8;">AD</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="timeline-row" id="tlRow2" style="padding-left:24%;">
+            <div class="timeline-pill progress" id="tlPill2" style="width:58%;">
+              <span class="pill-pct" id="tlPct2">80%</span>
+              <span id="tlLabel2">Tanda Tangan Minuta Akta</span>
+              <div class="mini-avatars">
+                <span style="background:#1152f2;">AD</span>
+                <span style="background:#64748b;">RH</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="timeline-row" id="tlRow3" style="padding-left:44%;">
+            <div class="timeline-pill progress" id="tlPill3" style="width:52%;">
+              <span class="pill-pct" id="tlPct3">45%</span>
+              <span id="tlLabel3">SK Pengesahan Kemenkumham</span>
+              <div class="mini-avatars">
+                <span style="background:#0b46db;">PW</span>
+                <span style="background:#475569;">KL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO DARK SERVICES SHOWCASE ("Success Project" style in design1.webp) -->
+  <section class="section" id="layanan">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="eyebrow">Lingkup Kewenangan Resmi</span>
+        <h2 class="section-title">Layanan Kenotariatan &amp; PPAT</h2>
+        <p class="section-desc">
+          Klik kategori layanan atau tekan tombol syarat dokumen pada setiap kartu untuk melihat berkas yang perlu disiapkan.
+        </p>
+      </div>
+
+      <div class="filter-tabs" data-reveal>
+        <button class="filter-btn active" data-filter="all">Semua Layanan</button>
+        <button class="filter-btn" data-filter="korporasi">Korporasi &amp; AHU</button>
+        <button class="filter-btn" data-filter="ppat">PPAT &amp; Pertanahan</button>
+        <button class="filter-btn" data-filter="notaris">Akta &amp; Legalisasi</button>
+      </div>
+
+      <div class="bento-services">
+        <!-- Card 1: Tall Featured Left -->
+        <article class="bento-service-card featured-tall tilt-card" data-category="korporasi" data-reveal="scale">
+          <div class="bento-bg-graphic"></div>
+          <div class="bento-doc-mockup">
+            <div class="mockup-line short"></div>
+            <div class="mockup-line"></div>
+            <div class="mockup-line"></div>
+            <div class="mockup-line" style="width:75%;"></div>
+          </div>
+          <div class="bento-card-top">
+            <span class="bento-badge">Korporasi &amp; AHU Online</span>
+          </div>
+          <div class="bento-card-bottom">
+            <div class="bento-card-info">
+              <h3>Pendirian &amp; Perubahan PT, CV, Yayasan</h3>
+              <p>Penyusunan akta pendirian badan usaha, berita acara RUPS, perubahan direksi/komisaris, hingga terbit SK Kemenkumham RI secara cepat.</p>
+            </div>
+            <button type="button" class="btn btn-outline-light btn-sm open-req-modal" data-service="pt">Lihat Syarat</button>
+          </div>
+        </article>
+
+        <!-- Card 2: Top Right Stacked -->
+        <article class="bento-service-card featured-wide tilt-card" data-category="ppat" data-reveal="scale">
+          <div class="bento-bg-graphic" style="background:radial-gradient(circle at 80% 25%, rgba(16,185,129,0.45), transparent 50%), linear-gradient(135deg, #232834, #14171f);"></div>
+          <div class="bento-doc-mockup">
+            <div class="mockup-line short" style="background:#34d399;"></div>
+            <div class="mockup-line"></div>
+            <div class="mockup-line" style="width:68%;"></div>
+          </div>
+          <div class="bento-card-top">
+            <span class="bento-badge">PPAT / Pertanahan</span>
+          </div>
+          <div class="bento-card-bottom">
+            <div class="bento-card-info">
+              <h3>Akta Jual Beli (AJB) &amp; Hibah Properti</h3>
+              <p>Peralihan hak atas tanah dan bangunan secara sah di hadapan PPAT berwenang beserta validasi pajak PPh/BPHTB.</p>
+            </div>
+            <button type="button" class="btn btn-outline-light btn-sm open-req-modal" data-service="ajb">Lihat Syarat</button>
+          </div>
+        </article>
+
+        <!-- Card 3: Bottom Right Stacked -->
+        <article class="bento-service-card featured-wide tilt-card" data-category="ppat" data-reveal="scale">
+          <div class="bento-bg-graphic" style="background:radial-gradient(circle at 80% 25%, rgba(99,102,241,0.5), transparent 50%), linear-gradient(135deg, #252736, #141620);"></div>
+          <div class="bento-doc-mockup">
+            <div class="mockup-line short" style="background:#818cf8;"></div>
+            <div class="mockup-line"></div>
+            <div class="mockup-line" style="width:60%;"></div>
+          </div>
+          <div class="bento-card-top">
+            <span class="bento-badge">Sertifikat BPN</span>
+          </div>
+          <div class="bento-card-bottom">
+            <div class="bento-card-info">
+              <h3>Balik Nama, Roya &amp; Cek Sertifikat SHM</h3>
+              <p>Pengecekan keaslian sertifikat bebas sengketa/blokir di BPN, penghapusan hak tanggungan (Roya), dan balik nama.</p>
+            </div>
+            <button type="button" class="btn btn-outline-light btn-sm open-req-modal" data-service="sertifikat">Lihat Syarat</button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="bento-service-card tilt-card" data-category="notaris" data-reveal="scale">
+          <div class="bento-bg-graphic"></div>
+          <div class="bento-card-top">
+            <span class="bento-badge">Kontrak Otentik</span>
+          </div>
+          <div class="bento-card-bottom">
+            <div>
+              <h3>Perjanjian Kerjasama &amp; Sewa</h3>
+              <p style="margin-bottom:1.1rem;">Akta perjanjian bisnis, joint venture, sewa ruko/gedung, dan perjanjian kawin.</p>
+              <button type="button" class="btn btn-outline-light btn-sm open-req-modal" data-service="kontrak">Lihat Syarat</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="bento-service-card tilt-card" data-category="notaris" data-reveal="scale">
+          <div class="bento-bg-graphic"></div>
+          <div class="bento-card-top">
+            <span class="bento-badge">Keluarga &amp; Waris</span>
+          </div>
+          <div class="bento-card-bottom">
+            <div>
+              <h3>Keterangan Hak Waris &amp; APHB</h3>
+              <p style="margin-bottom:1.1rem;">Penetapan ahli waris sah (SKHW), wasiat, serta pembagian hak bersama harta waris.</p>
+              <button type="button" class="btn btn-outline-light btn-sm open-req-modal" data-service="waris">Lihat Syarat</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="bento-service-card tilt-card" data-category="notaris" data-reveal="scale">
+          <div class="bento-bg-graphic"></div>
+          <div class="bento-card-top">
+            <span class="bento-badge">Pengesahan Dokumen</span>
+          </div>
+          <div class="bento-card-bottom">
+            <div>
+              <h3>Legalisasi &amp; Waarmerking</h3>
+              <p style="margin-bottom:1.1rem;">Pengesahan tanda tangan di hadapan Notaris, pembukuan surat, dan salinan sesuai asli.</p>
+              <button type="button" class="btn btn-outline-light btn-sm open-req-modal" data-service="legalisasi">Lihat Syarat</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:2.3rem;" data-reveal>
+        <a href="#kontak" class="btn btn-primary">Konsultasikan Layanan Anda</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DUAL-ROW INTERACTIVE DOCUMENT EXPLORATION MARQUEE ("UI Design Exploration" in design1.webp) -->
+  <section class="exploration-section" id="eksplorasi">
+    <div class="container">
+      <div class="exploration-header" data-reveal>
+        <div class="exploration-header-left">
+          <span class="eyebrow">Eksplorasi Instrumen Hukum</span>
+          <h2 class="section-title">Katalog Akta &amp; Dokumen Legal</h2>
+          <p class="section-desc">
+            Arahkan kursor untuk menjeda animasi dan klik kartu mana pun untuk melihat daftar persyaratan dokumen secara langsung.
+          </p>
+        </div>
+        <a href="login.html" class="btn btn-primary btn-sm">Pantau di Portal Klien</a>
+      </div>
+    </div>
+
+    <div class="marquee-wrapper">
+      <!-- Row 1 (Scrolls Left) -->
+      <div class="marquee-track marquee-left" id="marqueeRow1">
+        <div class="doc-preview-card open-req-modal" data-service="pt">
+          <div class="doc-preview-screen dark-theme">
+            <span class="doc-chip-code">AKTA-AHU • 01</span>
+            <div class="doc-screen-title">Akta Pendirian Perseroan Terbatas (PT)</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Estimasi 2–4 Hari</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+
+        <div class="doc-preview-card open-req-modal" data-service="ajb">
+          <div class="doc-preview-screen">
+            <span class="doc-chip-code">PPAT-BPN • 02</span>
+            <div class="doc-screen-title">Akta Jual Beli (AJB) Tanah &amp; Bangunan</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Peralihan Hak</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+
+        <div class="doc-preview-card open-req-modal" data-service="kontrak">
+          <div class="doc-preview-screen dark-theme">
+            <span class="doc-chip-code">NOT-BIZ • 03</span>
+            <div class="doc-screen-title">Akta Perjanjian Kerjasama &amp; Investasi</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Perlindungan Mitra</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+
+        <div class="doc-preview-card open-req-modal" data-service="sertifikat">
+          <div class="doc-preview-screen">
+            <span class="doc-chip-code">ATR-CEK • 04</span>
+            <div class="doc-screen-title">Pengecekan Sertifikat SHM &amp; Roya Bank</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Validasi BPN</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 2 (Scrolls Right) -->
+      <div class="marquee-track marquee-right" id="marqueeRow2">
+        <div class="doc-preview-card open-req-modal" data-service="waris">
+          <div class="doc-preview-screen">
+            <span class="doc-chip-code">SKHW-APHB • 05</span>
+            <div class="doc-screen-title">Surat Keterangan Hak Waris &amp; Pembagian Aset</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Hukum Keluarga</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+
+        <div class="doc-preview-card open-req-modal" data-service="legalisasi">
+          <div class="doc-preview-screen dark-theme">
+            <span class="doc-chip-code">LEG-WRM • 06</span>
+            <div class="doc-screen-title">Legalisasi, Waarmerking &amp; Copy Collationee</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Selesai Hari Sama</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+
+        <div class="doc-preview-card open-req-modal" data-service="pt">
+          <div class="doc-preview-screen">
+            <span class="doc-chip-code">RUPS-AD • 07</span>
+            <div class="doc-screen-title">Berita Acara RUPS &amp; Perubahan Direksi</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Korporasi</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+
+        <div class="doc-preview-card open-req-modal" data-service="ajb">
+          <div class="doc-preview-screen dark-theme">
+            <span class="doc-chip-code">PPAT-HBH • 08</span>
+            <div class="doc-screen-title">Akta Hibah Tanah &amp; Balik Nama Keluarga</div>
+          </div>
+          <div class="doc-preview-meta">
+            <span>Pertanahan</span>
+            <span>Lihat Syarat &rarr;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE TESTIMONIAL CAROUSEL (matching design1.webp) -->
+  <section class="section" id="testimoni">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="eyebrow">Pengalaman Klien Kami</span>
+        <h2 class="section-title">Testimoni Klien</h2>
+        <p class="section-desc">
+          Kepercayaan dari para pelaku usaha, direksi perusahaan, dan pemilik properti yang telah kami dampingi.
+        </p>
+      </div>
+
+      <div class="testimonial-box" data-reveal>
+        <div class="quote-watermark" aria-hidden="true">“</div>
+
+        <div class="testimonial-company" id="testiCompany">
+          <span class="dot-blue"></span>
+          <span>PT Sinar Abadi Logistik</span>
+        </div>
+
+        <blockquote class="testimonial-quote" id="testiQuote">
+          “Pengurusan Akta Pendirian anak usaha dan perubahan RUPS di Kantor Sopiah Notaris sangat rapi, transparan, dan selesai lebih cepat dari jadwal. Adanya Portal Klien memudahkan tim legal kami memantau progres SK Kemenkumham tanpa harus bolak-balik menelepon.”
+        </blockquote>
+
+        <div class="testimonial-author">
+          <strong id="testiAuthor">Hendra Kusuma &amp; Ratna Sari</strong>
+          <span id="testiRole">Direktur Operasional, PT Sinar Abadi Logistik</span>
+        </div>
+
+        <div class="testimonial-controls" id="testiDots">
+          <button type="button" class="testi-dot active" data-index="0" aria-label="Testimoni 1"></button>
+          <button type="button" class="testi-dot" data-index="1" aria-label="Testimoni 2"></button>
+          <button type="button" class="testi-dot" data-index="2" aria-label="Testimoni 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section" id="faq" style="padding-top:2rem;">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="eyebrow">Informasi Penting</span>
+        <h2 class="section-title">Pertanyaan Umum (FAQ)</h2>
+      </div>
+
+      <div class="faq-list" data-reveal>
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span>Apa perbedaan layanan Notaris dan PPAT di kantor ini?</span>
+            <span class="faq-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <strong>Notaris</strong> berwenang membuat akta otentik terkait perbuatan dan perjanjian hukum umum (Pendirian PT/CV/Yayasan, Kontrak Bisnis, Wasiat, SKHW, Legalisasi). Sedangkan <strong>PPAT</strong> khusus menangani akta pertanahan seperti Akta Jual Beli (AJB), Akta Hibah, APHB, dan pembebanan Hak Tanggungan ke BPN.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span>Bagaimana cara login untuk mengecek status berkas akta saya?</span>
+            <span class="faq-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Klik tombol <strong>Login Portal</strong> di kanan atas halaman, lalu masuk dengan akun email Anda (atau gunakan akun demo yang tersedia). Di dalam dashboard Anda dapat memantau tahapan verifikasi hingga notifikasi salinan akta selesai.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button">
+            <span>Berapa lama proses pembuatan Akta Pendirian PT hingga SK terbit?</span>
+            <span class="faq-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Setelah nama PT disetujui dan seluruh dokumen identitas (KTP &amp; NPWP pengurus/pemegang saham) lengkap serta minuta ditandatangani, SK Pengesahan Kemenkumham RI terbit dalam waktu <strong>2–4 hari kerja</strong>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLUE CTA BANNER + CONSULTATION FORM SECTION -->
+  <section class="section" id="kontak">
+    <div class="container">
+      <!-- Royal Blue CTA Banner matching bottom of design1.webp -->
+      <div class="cta-blue-banner" data-reveal="scale">
+        <div>
+          <h3>Urusi Legalitas Bersama Sopiah Notaris</h3>
+          <p>Dapatkan kepastian hukum yang rapi, ramah, dan terintegrasi portal digital untuk bisnis maupun aset properti Anda.</p>
+        </div>
+        <a href="login.html" class="btn btn-white">Portal &amp; Registrasi</a>
+      </div>
+
+      <!-- Contact & Appointment Form -->
+      <div class="contact-grid">
+        <div class="contact-info-card" data-reveal="left">
+          <div>
+            <span class="eyebrow">Kantor Resmi</span>
+            <h3 style="font-size:1.65rem;margin-bottom:0.5rem;">Jadwalkan Konsultasi Tatap Muka</h3>
+            <p style="font-size:0.9rem;color:var(--ink-500);">
+              Tim sekretariat kami siap membantu menyiapkan daftar cek dokumen sebelum Anda hadir ke kantor.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Alamat Kantor</strong>
+                  <span>Gedung Graha Niaga Lt. 5, Jl. Jend. Sudirman Kav. 48, Jakarta Selatan</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Telepon &amp; Sekretariat</strong>
+                  <span>(021) 5790-4421 / 0812-8899-7766</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Jam Layanan</strong>
+                  <span>Senin – Jumat: 08.30 – 17.00 WIB (Sabtu dengan Janji Temu)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--border-subtle);font-size:0.82rem;color:var(--ink-400);">
+            SK Menkumham RI: AHU-0148.AH.02.01 • SK BPN RI: 218/KEP-17.3/VIII
+          </div>
+        </div>
+
+        <div class="form-card" data-reveal="right">
+          <h3 style="font-size:1.55rem;margin-bottom:0.35rem;">Formulir Reservasi Konsultasi</h3>
+          <p style="font-size:0.88rem;color:var(--ink-500);margin-bottom:1.4rem;">
+            Permohonan jadwal yang dikirim otomatis tercatat pada dashboard Portal Klien &amp; Admin.
+          </p>
+
+          <div id="consultAlert" class="alert"></div>
+
+          <form id="consultForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="consultName">Nama Lengkap</label>
+                <input type="text" id="consultName" class="form-control" placeholder="Contoh: Budi Santoso" required />
+              </div>
+              <div class="form-group">
+                <label for="consultPhone">Nomor WhatsApp</label>
+                <input type="tel" id="consultPhone" class="form-control" placeholder="0812-xxxx-xxxx" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="consultEmail">Alamat Email</label>
+                <input type="email" id="consultEmail" class="form-control" placeholder="nama@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="consultDate">Rencana Tanggal</label>
+                <input type="date" id="consultDate" class="form-control" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="consultService">Pilih Layanan</label>
+              <select id="consultService" class="form-control" required>
+                <option value="Pendirian & Perubahan PT / CV / Yayasan">Pendirian &amp; Perubahan PT / CV / Yayasan</option>
+                <option value="Akta Jual Beli (AJB) & Hibah Tanah/Bangunan">Akta Jual Beli (AJB) &amp; Hibah Tanah/Bangunan</option>
+                <option value="Balik Nama, Roya & Pengecekan Sertifikat">Balik Nama, Roya &amp; Pengecekan Sertifikat</option>
+                <option value="Akta Perjanjian Kerjasama & Kontrak Bisnis">Akta Perjanjian Kerjasama &amp; Kontrak Bisnis</option>
+                <option value="Surat Keterangan Hak Waris (SKHW) & APHB">Surat Keterangan Hak Waris (SKHW) &amp; APHB</option>
+                <option value="Legalisasi, Waarmerking & Copy Collationee">Legalisasi, Waarmerking &amp; Copy Collationee</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="consultMessage">Ringkasan Kebutuhan</label>
+              <textarea id="consultMessage" class="form-control" placeholder="Tuliskan singkat dokumen atau transaksi yang ingin dikonsultasikan..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Kirim Jadwal Konsultasi
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL PERSYARATAN DOKUMEN -->
+  <div class="modal-backdrop" id="reqModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <span class="service-tag" id="modalCategory">Kategori</span>
+          <h3 id="modalTitle" style="font-size:1.45rem;">Judul Layanan</h3>
+        </div>
+        <button class="modal-close" id="closeModalBtn" aria-label="Tutup">&times;</button>
+      </div>
+      <p id="modalDesc" style="font-size:0.9rem;color:var(--ink-500);"></p>
+      <h4 style="margin-top:1.1rem;font-size:0.98rem;">Dokumen Persyaratan Umum:</h4>
+      <ul class="req-list" id="modalList"></ul>
+      <div style="display:flex;gap:0.75rem;justify-content:flex-end;flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary btn-sm" id="modalConsultBtn">Konsultasikan Layanan Ini</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:0.85rem;">
+            <div class="brand-mark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 3v18"></path>
+                <path d="M5 7h14"></path>
+                <path d="M5 7l-3 6h6l-3-6z"></path>
+                <path d="M19 7l-3 6h6l-3-6z"></path>
+              </svg>
+            </div>
+            <span class="brand-name">Sopiah<span>Notaris</span></span>
+          </a>
+          <p style="font-size:0.87rem;color:var(--ink-500);max-width:300px;">
+            Kantor Notaris &amp; PPAT Pratama Wijaya, S.H., M.Kn. Menghadirkan kepastian hukum modern, cepat, dan transparan.
+          </p>
+        </div>
+
+        <div>
+          <h4>Menu Utama</h4>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#timeline">Simulasi Timeline</a></li>
+            <li><a href="#layanan">Layanan Hukum</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Layanan Populer</h4>
+          <ul class="footer-links">
+            <li><a href="#layanan">Pendirian PT &amp; CV</a></li>
+            <li><a href="#layanan">Akta Jual Beli (AJB)</a></li>
+            <li><a href="#layanan">Balik Nama Sertifikat</a></li>
+            <li><a href="#layanan">Legalisasi Dokumen</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Akses Klien</h4>
+          <p style="font-size:0.86rem;color:var(--ink-500);margin-bottom:0.9rem;">
+            Pantau berkas akta atau ajukan konsultasi melalui akun portal Anda.
+          </p>
+          <a href="login.html" class="btn btn-outline-dark btn-sm">Masuk Portal Klien</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kantor Notaris &amp; PPAT Pratama Wijaya, S.H., M.Kn.</span>
+        <span>Terdaftar Resmi Kemenkumham RI &amp; ATR/BPN</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Klien &amp; Panel Notaris | Wijaya Notaris &amp; PPAT</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="portal-layout">
+
+  <!-- MODERN GLASS TOPBAR PORTAL -->
+  <header class="portal-topbar">
+    <div class="container portal-topbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 3v18"></path>
+            <path d="M5 7h14"></path>
+            <path d="M5 7l-3 6h6l-3-6z"></path>
+            <path d="M19 7l-3 6h6l-3-6z"></path>
+          </svg>
+        </div>
+        <span class="brand-name">Wijaya<span>Notaris</span></span>
+      </a>
+
+      <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+        <div class="user-pill">
+          <div class="user-avatar" id="userAvatarInitial">U</div>
+          <div>
+            <div style="font-weight:700;font-size:0.86rem;color:var(--ink-900);line-height:1.15;" id="userNameDisplay">Memuat...</div>
+            <span class="role-badge" id="userRoleBadge">Klien</span>
+          </div>
+        </div>
+
+        <a href="index.html" class="btn btn-outline-dark btn-sm">Beranda Profil</a>
+        <button type="button" class="btn btn-primary btn-sm" id="logoutBtn">Keluar</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- KONTEN UTAMA DASHBOARD -->
+  <main class="portal-main">
+    <div class="container">
+      <div class="portal-welcome" style="animation:fadeSlideIn 0.4s ease;">
+        <div>
+          <span class="eyebrow" style="margin-bottom:0.25rem;">Portal Layanan Digital</span>
+          <h1 id="welcomeHeading" style="font-size:1.95rem;margin-bottom:0.25rem;">Selamat Datang</h1>
+          <p id="welcomeSub" style="color:var(--ink-500);font-size:0.92rem;"></p>
+        </div>
+        <button type="button" class="btn btn-primary" id="primaryActionBtn">+ Ajukan Konsultasi Baru</button>
+      </div>
+
+      <!-- KARTU RINGKASAN STATISTIK -->
+      <div class="stats-cards">
+        <div class="stat-box">
+          <div class="stat-box-label">Total Berkas Akta</div>
+          <div class="stat-box-value" id="statTotal">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-box-label">Dalam Proses / Verifikasi</div>
+          <div class="stat-box-value" id="statProcess" style="color:var(--blue-500);">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-box-label">Akta Selesai Terbit</div>
+          <div class="stat-box-value" id="statDone" style="color:#0b7a43;">0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-box-label">Jadwal Konsultasi</div>
+          <div class="stat-box-value" id="statAppointments" style="color:#b26a00;">0</div>
+        </div>
+      </div>
+
+      <!-- TABEL BERKAS PENGURUSAN AKTA -->
+      <section class="portal-card">
+        <div class="portal-card-header">
+          <div>
+            <h2 style="font-size:1.35rem;">Status Pengurusan Akta &amp; Dokumen PPAT</h2>
+            <p style="font-size:0.85rem;color:var(--ink-500);">Daftar berkas resmi yang tercatat pada sistem Wijaya Notaris.</p>
+          </div>
+          <div class="portal-toolbar">
+            <input type="text" id="searchDeedInput" class="form-control" placeholder="Cari no. akta / layanan..." style="width:220px;padding:0.55rem 0.9rem;font-size:0.86rem;border-radius:999px;" />
+            <select id="statusDeedFilter" class="form-control" style="width:180px;padding:0.55rem 0.9rem;font-size:0.86rem;border-radius:999px;">
+              <option value="all">Semua Status</option>
+              <option value="Verifikasi Berkas">Verifikasi Berkas</option>
+              <option value="Sedang Diproses">Sedang Diproses</option>
+              <option value="Selesai">Selesai</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>No. Registrasi</th>
+                <th>Nama Penghadap / Klien</th>
+                <th>Jenis Akta / Layanan</th>
+                <th>Status</th>
+                <th>Keterangan Progres</th>
+                <th id="actionColHeader">Ubah Status</th>
+              </tr>
+            </thead>
+            <tbody id="deedsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TABEL JADWAL JANJI TEMU KONSULTASI -->
+      <section class="portal-card">
+        <div class="portal-card-header">
+          <div>
+            <h2 style="font-size:1.35rem;">Daftar Jadwal Konsultasi</h2>
+            <p style="font-size:0.85rem;color:var(--ink-500);">Riwayat permohonan janji temu konsultasi dengan Notaris &amp; PPAT.</p>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Kode Jadwal</th>
+                <th>Nama &amp; Kontak</th>
+                <th>Keperluan Layanan</th>
+                <th>Tanggal Rencana</th>
+                <th>Status Konfirmasi</th>
+              </tr>
+            </thead>
+            <tbody id="appointmentsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- MODAL TAMBAH BERKAS (ADMIN) / AJUKAN KONSULTASI (KLIEN) -->
+  <div class="modal-backdrop" id="portalModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="portalModalTitle" style="font-size:1.35rem;">Formulir</h3>
+        <button class="modal-close" id="closePortalModal" aria-label="Tutup">&times;</button>
+      </div>
+
+      <!-- FORM ADMIN: TAMBAH BERKAS AKTA BARU -->
+      <div id="adminDeedFormWrap" style="display:none;">
+        <form id="addDeedForm">
+          <div class="form-group">
+            <label for="deedClientName">Nama Penghadap / Klien</label>
+            <input type="text" id="deedClientName" class="form-control" placeholder="Contoh: Budi Santoso" required />
+          </div>
+          <div class="form-group">
+            <label for="deedClientEmail">Email Klien (Agar tampil di akun klien)</label>
+            <input type="email" id="deedClientEmail" class="form-control" placeholder="klien@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="deedService">Jenis Akta / Layanan</label>
+            <select id="deedService" class="form-control" required>
+              <option value="Pendirian PT (Perseroan Terbatas)">Pendirian PT (Perseroan Terbatas)</option>
+              <option value="Akta Perubahan Anggaran Dasar (RUPS)">Akta Perubahan Anggaran Dasar (RUPS)</option>
+              <option value="Akta Jual Beli (AJB) & Balik Nama SHM">Akta Jual Beli (AJB) &amp; Balik Nama SHM</option>
+              <option value="Pengecekan Sertifikat & Roya BPN">Pengecekan Sertifikat &amp; Roya BPN</option>
+              <option value="Akta Perjanjian Kerjasama Bisnis">Akta Perjanjian Kerjasama Bisnis</option>
+              <option value="Legalisasi / Waarmerking Dokumen">Legalisasi / Waarmerking Dokumen</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="deedNotes">Catatan Progres Awal</label>
+            <input type="text" id="deedNotes" class="form-control" placeholder="Contoh: Dokumen KTP & NPWP sedang diverifikasi" required />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Simpan Berkas Akta</button>
+        </form>
+      </div>
+
+      <!-- FORM KLIEN: AJUKAN JADWAL KONSULTASI -->
+      <div id="clientApptFormWrap" style="display:none;">
+        <form id="addClientApptForm">
+          <div class="form-group">
+            <label for="clientApptService">Pilih Layanan Konsultasi</label>
+            <select id="clientApptService" class="form-control" required>
+              <option value="Pendirian & Perubahan PT / CV / Yayasan">Pendirian &amp; Perubahan PT / CV / Yayasan</option>
+              <option value="Akta Jual Beli (AJB) & Hibah Tanah/Bangunan">Akta Jual Beli (AJB) &amp; Hibah Tanah/Bangunan</option>
+              <option value="Balik Nama, Roya & Pengecekan Sertifikat">Balik Nama, Roya &amp; Pengecekan Sertifikat</option>
+              <option value="Akta Perjanjian Kerjasama & Kontrak Bisnis">Akta Perjanjian Kerjasama &amp; Kontrak Bisnis</option>
+              <option value="Surat Keterangan Hak Waris (SKHW) & APHB">Surat Keterangan Hak Waris (SKHW) &amp; APHB</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="clientApptDate">Rencana Tanggal Pertemuan</label>
+            <input type="date" id="clientApptDate" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="clientApptNotes">Catatan Tambahan</label>
+            <textarea id="clientApptNotes" class="form-control" placeholder="Tuliskan jam rencana kedatangan atau pertanyaan singkat..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Kirim Jadwal Konsultasi</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

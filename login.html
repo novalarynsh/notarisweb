@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Portal Klien &amp; Admin | Wijaya Notaris &amp; PPAT</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <main class="auth-page">
+    <!-- SISI KIRI: SHOWCASE ROYAL BLUE MODERN -->
+    <section class="auth-showcase">
+      <div style="position:relative;z-index:2;">
+        <a href="index.html" class="brand">
+          <div class="brand-mark" style="background:rgba(255,255,255,0.2);box-shadow:none;">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 3v18"></path>
+              <path d="M5 7h14"></path>
+              <path d="M5 7l-3 6h6l-3-6z"></path>
+              <path d="M19 7l-3 6h6l-3-6z"></path>
+            </svg>
+          </div>
+          <span class="brand-name" style="color:#fff;">Wijaya<span style="color:#93c5fd;">Notaris</span></span>
+        </a>
+      </div>
+
+      <div class="auth-showcase-content">
+        <div style="display:inline-flex;align-items:center;gap:0.45rem;padding:0.35rem 0.85rem;border-radius:999px;background:rgba(255,255,255,0.14);font-size:0.78rem;font-weight:600;margin-bottom:1.1rem;">
+          Portal Layanan Digital Kenotariatan
+        </div>
+        <h1>Pantau Progres Akta &amp; Jadwal Konsultasi Secara Real-Time</h1>
+        <p>
+          Masuk ke Portal Klien untuk mengecek tahapan verifikasi berkas akta otentik, pengurusan PPAT pertanahan, maupun riwayat reservasi konsultasi Anda.
+        </p>
+
+        <div class="demo-box">
+          <div class="demo-box-title">Akun Demo (Klik untuk Isi Otomatis)</div>
+          <div class="demo-accounts">
+            <button type="button" class="demo-btn" id="fillClientBtn">
+              <strong>Akun Klien</strong>
+              <span>klien@email.com<br>Sandi: klien123</span>
+            </button>
+            <button type="button" class="demo-btn" id="fillAdminBtn">
+              <strong>Akun Admin Notaris</strong>
+              <span>admin@notariswijaya.id<br>Sandi: admin123</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div style="position:relative;z-index:2;font-size:0.85rem;">
+        <a href="index.html" style="color:#fff;font-weight:600;opacity:0.9;">&larr; Kembali ke Beranda Company Profile</a>
+      </div>
+    </section>
+
+    <!-- SISI KANAN: KARTU FORM LOGIN & REGISTRASI -->
+    <section class="auth-panel">
+      <div class="auth-card" style="animation:fadeSlideIn 0.45s cubic-bezier(0.22,1,0.36,1);">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab active" id="tabLoginBtn">Masuk Akun</button>
+          <button type="button" class="auth-tab" id="tabRegisterBtn">Daftar Klien Baru</button>
+        </div>
+
+        <div id="authAlert" class="alert"></div>
+
+        <!-- FORM LOGIN -->
+        <form id="loginForm">
+          <h2 style="font-size:1.65rem;margin-bottom:0.35rem;">Selamat Datang Kembali</h2>
+          <p style="font-size:0.88rem;color:var(--ink-500);margin-bottom:1.4rem;">
+            Masukkan email dan kata sandi untuk mengakses Portal Wijaya Notaris.
+          </p>
+
+          <div class="form-group">
+            <label for="loginEmail">Alamat Email</label>
+            <input type="email" id="loginEmail" class="form-control" placeholder="nama@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Kata Sandi</label>
+            <div class="password-wrapper">
+              <input type="password" id="loginPassword" class="form-control" placeholder="Masukkan kata sandi" required />
+              <button type="button" class="password-toggle" data-target="loginPassword">Lihat</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:0.5rem;">
+            Masuk ke Portal
+          </button>
+        </form>
+
+        <!-- FORM REGISTRASI -->
+        <form id="registerForm" style="display:none;">
+          <h2 style="font-size:1.65rem;margin-bottom:0.35rem;">Registrasi Akun Klien</h2>
+          <p style="font-size:0.88rem;color:var(--ink-500);margin-bottom:1.4rem;">
+            Buat akun untuk mengajukan konsultasi dan memantau berkas akta Anda.
+          </p>
+
+          <div class="form-group">
+            <label for="regName">Nama Lengkap Sesuai KTP</label>
+            <input type="text" id="regName" class="form-control" placeholder="Contoh: Andi Pratama" required />
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Alamat Email</label>
+            <input type="email" id="regEmail" class="form-control" placeholder="andi@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="regPhone">Nomor Telepon / WhatsApp</label>
+            <input type="tel" id="regPhone" class="form-control" placeholder="0812-xxxx-xxxx" required />
+          </div>
+
+          <div class="form-group">
+            <label for="regPassword">Buat Kata Sandi (Min. 6 Karakter)</label>
+            <div class="password-wrapper">
+              <input type="password" id="regPassword" class="form-control" placeholder="Minimal 6 karakter" minlength="6" required />
+              <button type="button" class="password-toggle" data-target="regPassword">Lihat</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:0.5rem;">
+            Daftar &amp; Masuk Portal
+          </button>
+        </form>
+
+        <div style="text-align:center;margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--border-subtle);font-size:0.85rem;">
+          <a href="index.html" style="color:var(--ink-900);font-weight:600;">Kembali ke Halaman Utama</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (getCurrentUser()) {
+        window.location.href = 'dashboard.html';
+        return;
+      }
+
+      const tabLoginBtn = document.getElementById('tabLoginBtn');
+      const tabRegisterBtn = document.getElementById('tabRegisterBtn');
+      const loginForm = document.getElementById('loginForm');
+      const registerForm = document.getElementById('registerForm');
+      const authAlert = document.getElementById('authAlert');
+
+      function clearAlert() {
+        authAlert.className = 'alert';
+        authAlert.textContent = '';
+      }
+
+      function showAlert(type, msg) {
+        authAlert.className = `alert alert-${type} show`;
+        authAlert.textContent = msg;
+      }
+
+      tabLoginBtn.addEventListener('click', () => {
+        tabLoginBtn.classList.add('active');
+        tabRegisterBtn.classList.remove('active');
+        loginForm.style.display = 'block';
+        registerForm.style.display = 'none';
+        clearAlert();
+      });
+
+      tabRegisterBtn.addEventListener('click', () => {
+        tabRegisterBtn.classList.add('active');
+        tabLoginBtn.classList.remove('active');
+        registerForm.style.display = 'block';
+        loginForm.style.display = 'none';
+        clearAlert();
+      });
+
+      document.querySelectorAll('.password-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = document.getElementById(btn.dataset.target);
+          if (input.type === 'password') {
+            input.type = 'text';
+            btn.textContent = 'Sembunyi';
+          } else {
+            input.type = 'password';
+            btn.textContent = 'Lihat';
+          }
+        });
+      });
+
+      document.getElementById('fillClientBtn').addEventListener('click', () => {
+        tabLoginBtn.click();
+        document.getElementById('loginEmail').value = 'klien@email.com';
+        document.getElementById('loginPassword').value = 'klien123';
+        showAlert('success', 'Akun demo Klien terisi. Klik tombol "Masuk ke Portal".');
+      });
+
+      document.getElementById('fillAdminBtn').addEventListener('click', () => {
+        tabLoginBtn.click();
+        document.getElementById('loginEmail').value = 'admin@notariswijaya.id';
+        document.getElementById('loginPassword').value = 'admin123';
+        showAlert('success', 'Akun demo Admin Notaris terisi. Klik tombol "Masuk ke Portal".');
+      });
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('loginEmail').value;
+        const password = document.getElementById('loginPassword').value;
+        const result = loginUser(email, password);
+
+        if (!result.ok) {
+          showAlert('error', result.message);
+          return;
+        }
+        window.location.href = 'dashboard.html';
+      });
+
+      registerForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('regName').value;
+        const email = document.getElementById('regEmail').value;
+        const phone = document.getElementById('regPhone').value;
+        const password = document.getElementById('regPassword').value;
+
+        if (password.length < 6) {
+          showAlert('error', 'Kata sandi minimal terdiri dari 6 karakter.');
+          return;
+        }
+
+        const result = registerUser({ name, email, phone, password });
+        if (!result.ok) {
+          showAlert('error', result.message);
+          return;
+        }
+        window.location.href = 'dashboard.html';
+      });
+    });
+  </script>
+</body>
+</html>
